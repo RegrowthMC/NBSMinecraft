@@ -1,6 +1,6 @@
 dependencies {
     // Dependencies
-    compileOnly("org.allaymc.allay:api:0.29.0")
+    compileOnly("org.allaymc.allay:api:0.30.0")
 
     // Projects
     api(project(":api"))
